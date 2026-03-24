@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body { margin:0; background:black; }
+iframe { border:0; width:100vw; height:100vh; }
+</style>
+</head>
+
+<body>
+
+<iframe id="slideFrame"></iframe>
+
+<script>
+const slideURL = "https://docs.google.com/presentation/d/e/2PACX-1vR9nmxuHllSKd0YTN9XsgMhwQESQfxSEdZmSj1wZ48ALF2tdYq2SUVutRM9LiLbXxTmvUY4zWnFTCPG/embed?start=true&loop=true&delayms=10000";
+
+document.getElementById("slideFrame").src = slideURL;
+
+setInterval(() => {
+  document.getElementById("slideFrame").src = slideURL + "&t=" + new Date().getTime();
+}, 1800000);
+</script>
+
+</body>
+</html>
